@@ -1,0 +1,7 @@
+* text=auto
+*.ps1 text eol=crlf
+*.cmd text eol=crlf
+*.bin binary
+*.der binary
+*.png binary
+*.patch binary

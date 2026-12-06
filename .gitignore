@@ -1,0 +1,14 @@
+# Generated binaries, caches and local runtime data
+.zig-cache/
+zig-out/
+__pycache__/
+*.py[cod]
+*.log
+*.jsonl
+*.pdb
+*.tmp
+*.bak
+.env
+.env.*
+!.envrc
+parayaya-cn0752-player.json
