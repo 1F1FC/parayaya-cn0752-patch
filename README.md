@@ -4,6 +4,8 @@
 
 配套服务端：[parayaya-cn0752-server](https://github.com/1F1FC/parayaya-cn0752-server)。仓库不含游戏客户端。
 
+可在 [Releases](https://github.com/1F1FC/parayaya-cn0752-patch/releases) 下载已编译的 Windows EXE/DLL 配对包，解压后按“使用”一节部署。自行构建方式如下。
+
 ## 构建
 
 需要 Windows x64 和 **Zig 0.15.1**。首次构建需要联网获取 `build.zig.zon` 中锁定版本的 zigzag 依赖。
